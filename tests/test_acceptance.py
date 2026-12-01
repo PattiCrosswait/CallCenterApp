@@ -130,3 +130,20 @@ def test_partial_evidence_still_allows_other_priorities():
     result = assess(values)
     assert result.priorities[0].title == 'Accuracy & communication'
     assert result.insufficient == ('Satisfaction',)
+
+
+@pytest.mark.parametrize('updates,title,urgent', [
+    ({'quality_points': 255}, 'Accuracy & communication', False),
+    ({'quality_points': 254.99}, 'Accuracy & communication', True),
+    ({'first_contact_resolved': 75}, 'Issue resolution', False),
+    ({'first_contact_resolved': 74}, 'Issue resolution', True),
+    ({'csat_positive': 16}, 'Customer communication', False),
+    ({'csat_positive': 15}, 'Customer communication', True),
+    ({'handling_seconds': 60000}, 'Workflow efficiency', False),
+    ({'handling_seconds': 60001}, 'Workflow efficiency', True),
+])
+def test_urgency_thresholds(updates, title, urgent):
+    result = assess(calculate(fixture(**updates)))
+    priority = next(priority for priority in result.priorities if priority.title == title)
+    assert priority.urgent is urgent
+    assert priority.urgency == ('Immediate coaching' if urgent else 'Coaching recommended')

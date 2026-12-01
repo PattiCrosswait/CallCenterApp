@@ -32,6 +32,10 @@ h2, h3 {letter-spacing:-.02em;}
   [data-testid="stTabPanel"] > [data-testid="stVerticalBlock"] > [data-testid="stHorizontalBlock"] {flex-wrap:wrap !important;}
   [data-testid="stTabPanel"] > [data-testid="stVerticalBlock"] > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {flex:1 1 320px !important; min-width:min(320px,100%) !important;}
 }
+.coaching-card.routine {background:#fff9e6; border-color:#ecd681; border-left-color:#c29200;}
+.coaching-card.urgent {background:#fff1f0; border-color:#edaaa6; border-left-color:#c42b27;}
+.coaching-card .urgency {font-size:14px; font-weight:700; color:#775700; margin-bottom:6px;}
+.coaching-card.urgent .urgency {color:#a51e1a;}
 .coaching-card {padding:17px 18px; border:1px solid #dce5e8; border-left:4px solid #087f73; background:#fff; border-radius:8px; margin:12px 0;}
 .coaching-card h4 {font-size:17px; margin:0 0 8px; color:#172b35;}
 .coaching-card p {font-size:15px; margin:6px 0; color:#374f5b;}
@@ -120,16 +124,19 @@ metric_cards(calculate(filtered), 'team_metrics')
 st.write('')
 summary_rows = []
 assessments = []
+agent_assessments = {}
 for agent_id, records in filtered.groupby('agent_id', sort=True):
     values = calculate(records)
     result = assess(values)
     assessments.append(result)
+    agent_assessments[agent_id] = result
     summary_rows.append({'Agent ID': agent_id, 'Agent': records.agent_name.iloc[0],
                          'Team': records.team_name.iloc[0], 'Calls': values.calls,
                          'Resolution (%)': values.resolution, 'Satisfaction (%)': values.satisfaction,
                          'Handling (min)': values.handling, 'Quality': values.quality,
                          'Responses': values.responses, 'Reviews': values.reviews,
                          'Focus': result.priorities[0].title if result.priorities else result.status,
+                         'Coaching': 'Immediate coaching' if any(p.urgent for p in result.priorities) else ('Coaching recommended' if result.priorities else 'No current priority'),
                          'Priority count': len(result.priorities)})
 agent_summary = pd.DataFrame(summary_rows)
 
@@ -161,7 +168,88 @@ def trend_chart(records, metric, key):
                      column_config={'Week': st.column_config.DateColumn(format='MM/DD/YYYY')})
 
 
-overview, workspace = st.tabs(['Team overview', 'Agent workspace'])
+def coaching_card(priority, heading=None):
+    severity = 'urgent' if priority.urgent else 'routine'
+    st.markdown(
+        f'<div class="coaching-card {severity}"><p class="urgency">{escape(priority.urgency)}</p>'
+        f'<h4>{escape(heading or priority.title)}</h4><p class="evidence">{escape(priority.evidence)}</p>'
+        f'<p>{escape(priority.action)}</p></div>', unsafe_allow_html=True)
+
+
+def urgency_legend():
+    st.caption('Yellow · Coaching recommended    |    Red · Immediate coaching')
+    with st.expander('Urgency thresholds'):
+        st.write('Red flags use fictional demo thresholds: quality below 85/100, resolution below 75%, '
+                 'satisfaction below 80%, or handling time above 10 minutes. Other triggered priorities are yellow.')
+        st.write('Sample-size requirements still apply. Handling-time advice requires quality and resolution '
+                 'to meet their targets. These flags identify where a manager should review the evidence first.')
+
+
+summary, overview, workspace = st.tabs(['Summary', 'Team overview', 'Agent workspace'])
+with summary:
+    st.subheader('Where to focus')
+    st.caption('Highlights reflect the selected teams and dates. Agents with urgent coaching appear first.')
+    immediate = int(agent_summary.Coaching.eq('Immediate coaching').sum())
+    routine = int(agent_summary.Coaching.eq('Coaching recommended').sum())
+    incomplete = sum(bool(result.insufficient) for result in assessments)
+    urgent_col, routine_col, evidence_col = st.columns(3)
+    urgent_col.markdown(f'### {immediate} immediate')
+    urgent_col.write('agents to prioritize for coaching')
+    routine_col.markdown(f'### {routine} routine')
+    routine_col.write('agents with yellow coaching priorities')
+    evidence_col.markdown(f'### {incomplete} incomplete')
+    evidence_col.write('agents with insufficient evidence for one or more metrics')
+    urgency_legend()
+    metric_column, agent_column = st.columns([1, 1.4], gap='large')
+    with metric_column:
+        st.subheader('Metric focus')
+        pooled = calculate(filtered)
+        metric_groups = [
+            ('Accuracy & communication', 'Quality', pooled.quality, '/100', '≥90/100'),
+            ('Issue resolution', 'Resolution', pooled.resolution, '%', '≥80%'),
+            ('Customer communication', 'Satisfaction', pooled.satisfaction, '%', '≥85%'),
+            ('Workflow efficiency', 'Handling time', pooled.handling, ' min', '≤8 min'),
+        ]
+        highlights = []
+        for focus, label, value, suffix, target in metric_groups:
+            priorities = [p for result in assessments for p in result.priorities if p.title == focus]
+            if priorities:
+                urgent_count = sum(p.urgent for p in priorities)
+                highlights.append((urgent_count, len(priorities), label, value, suffix, target))
+        highlights.sort(key=lambda item: (-item[0], -item[1]))
+        for urgent_count, count, label, value, suffix, target in highlights:
+            st.markdown(f'**{label} · {count} agents need coaching**')
+            st.write(f'{urgent_count} immediate · {count - urgent_count} routine')
+            st.caption(f'Selected-team result {display(value, suffix)} · Sample target {target}')
+        if not highlights:
+            st.info('No coaching priorities were triggered for the selected period.')
+        else:
+            st.caption('Team averages can meet a target while individual agents need coaching.')
+        if incomplete:
+            missing_names = [row['Agent'] for row in summary_rows
+                             if agent_assessments[row['Agent ID']].insufficient]
+            st.markdown('**Collect more evidence**')
+            st.write(', '.join(missing_names))
+            st.caption('Check the missing measures and sample counts in Agent workspace.')
+    with agent_column:
+        st.subheader('Agents to focus on')
+        queue = [row for row in summary_rows if row['Priority count']]
+        queue.sort(key=lambda row: (
+            -sum(p.urgent for p in agent_assessments[row['Agent ID']].priorities),
+            -row['Priority count'], row['Agent']))
+        show_all = st.checkbox('Show all agents needing coaching', key='show_all_focus') if len(queue) > 5 else True
+        for row in queue if show_all else queue[:5]:
+            priorities = agent_assessments[row['Agent ID']].priorities
+            first = next((priority for priority in priorities if priority.urgent), priorities[0])
+            coaching_card(first, f"{row['Agent']} · {row['Team']}")
+            other_focus = [priority.title for priority in priorities if priority is not first]
+            if other_focus:
+                st.caption('Also review · ' + ', '.join(other_focus))
+        if not queue:
+            st.info('No agents currently have a coaching priority. Review incomplete evidence before drawing conclusions.')
+        elif len(queue) > 5 and not show_all:
+            st.caption(f'Showing 5 of {len(queue)} agents. Open Agent workspace for their full evidence and priorities.')
+
 with overview:
     left, right = st.columns([2, 1], gap='large')
     with left:
@@ -181,7 +269,12 @@ with overview:
     st.caption('Click a column heading to sort. Open Agent workspace to explore an agent’s results and coaching priorities.')
     numeric_config = {name: st.column_config.NumberColumn(format='%.1f') for name in
                       ['Resolution (%)', 'Satisfaction (%)', 'Handling (min)', 'Quality']}
-    st.dataframe(agent_summary.drop(columns=['Agent ID', 'Priority count', 'Responses', 'Reviews']),
+    comparison = agent_summary.drop(columns=['Agent ID', 'Priority count', 'Responses', 'Reviews'])
+    styled_comparison = comparison.style.map(
+        lambda value: 'background-color: #fff1f0; color: #a51e1a' if value == 'Immediate coaching' else
+        ('background-color: #fff9e6; color: #775700' if value == 'Coaching recommended' else ''),
+        subset=['Coaching'])
+    st.dataframe(styled_comparison,
                  hide_index=True, use_container_width=True, height=440, column_config=numeric_config)
 
 with workspace:
@@ -205,8 +298,9 @@ with workspace:
     with coaching:
         st.subheader('Coaching priorities')
         st.caption('Suggestions use fictional sample targets. Discuss the evidence with the agent to choose a focus.')
+        urgency_legend()
         for priority in assessment.priorities:
-            st.markdown(f'<div class="coaching-card"><h4>{escape(priority.title)}</h4><p class="evidence">{escape(priority.evidence)}</p><p>{escape(priority.action)}</p></div>', unsafe_allow_html=True)
+            coaching_card(priority)
         if not assessment.priorities:
             st.info(assessment.status)
         if assessment.insufficient:

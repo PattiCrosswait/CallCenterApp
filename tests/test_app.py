@@ -47,3 +47,21 @@ def test_zero_call_weekend_and_incomplete_range():
     app.date_input(key='dates').set_value((date(2026, 10, 12),)).run()
     assert not app.exception
     assert any('Choose an end date' in element.value for element in app.info)
+
+
+def test_summary_and_colored_priorities_follow_filters():
+    app = start()
+    assert [tab.label for tab in app.tabs] == ['Summary', 'Team overview', 'Agent workspace']
+    cards = [item.value for item in app.markdown if 'coaching-card urgent' in item.value]
+    assert cards
+    assert any('Immediate coaching' in card for card in cards)
+    app.multiselect(key='teams').set_value(['South']).run()
+    assert not app.exception
+    assert any('4 of 6 agents' in item.value for item in app.markdown)
+    assert not any('Alex Rivera' in item.value for item in app.markdown if 'coaching-card' in item.value)
+    app.selectbox(key='agent_id').set_value('A019').run()
+    assert any('coaching-card routine' in item.value and 'Workflow efficiency' in item.value for item in app.markdown)
+    app.date_input(key='dates').set_value((date(2026, 10, 10), date(2026, 10, 11))).run()
+    assert not app.exception
+    assert not any('coaching-card urgent' in item.value for item in app.markdown)
+    assert any('0 immediate' in item.value for item in app.markdown)

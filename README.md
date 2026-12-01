@@ -17,10 +17,11 @@ Open http://127.0.0.1:8501. The environment on Raphael’s machine is already in
 ## Use the app
 
 1. Choose teams and a date range in the sidebar. On a narrow window, expand the sidebar using the top-left button.
-2. Review the five summary metrics and choose a weekly trend in Team overview.
-3. Sort the agent comparison table by clicking a column heading.
-4. Open Agent workspace and select an agent. Review their metrics, trend, evidence counts and coaching priorities.
-5. Use Reset filters to restore all teams and dates.
+2. Open Summary for metric highlights and agents ranked by coaching urgency. Red means immediate coaching and yellow means routine coaching. Expand Urgency thresholds to see the fictional settings.
+3. Review the five summary metrics and choose a weekly trend in Team overview.
+4. Sort the agent comparison table by clicking a column heading.
+5. Open Agent workspace and select an agent. Review their metrics, trend, evidence counts and coaching priorities.
+6. Use Reset filters to restore all teams and dates.
 
 All calculations and advice follow the active filters. Survey and quality sample sizes appear in agent details and chart tables. Charts have a table of weekly values. Blank denominators show N/A. The sample targets are quality ≥90, resolution ≥80%, satisfaction ≥85%, and handling time ≤8 minutes. Efficiency advice requires adequate quality and resolution. Agents with incomplete evidence receive an insufficient-data message for the affected measures.
 

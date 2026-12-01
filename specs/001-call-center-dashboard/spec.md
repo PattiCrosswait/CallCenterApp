@@ -30,3 +30,10 @@ Show up to three priorities in table order, starting with quality. With sufficie
 Use contract tests AT01 through AT10 for both builds. Include weighted aggregation, exact-target values, insufficient observations, invalid rows, empty results and changing teams while viewing an agent. For example, 8 of 10 and 45 of 90 calls resolved together yield 53.0%. A manager should be able to filter, compare, inspect a trend and explain one coaching suggestion.
 
 Use the same generated CSVs for both builds. Login, live integrations, real employee data and saved coaching notes are outside this first version. The original scope is confirmed for this build. Dataset version 1.0.0 covers October 5 through November 29, 2026, with team sizes 7, 7 and 6. The manifest records file hashes for partner verification.
+
+
+## Manager summary and coaching urgency
+
+Added at Raphael’s request on November 30, 2026. Summary sits alongside Team overview and Agent workspace and uses the same active team/date filters. It shows counts of agents needing immediate or routine coaching, incomplete evidence, metric focus counts, and an agent queue ordered by number of urgent issues, then total priorities, then name. A manager can expand the queue beyond its first five agents.
+
+Routine priorities are yellow. Immediate priorities are red with a text label. Initial fictional urgency thresholds are quality below 85/100, resolution below 75%, satisfaction below 80%, and handling time above 10 minutes. Exact urgency thresholds remain routine. Existing target triggers, sample-size requirements and handling-time safeguards still apply. Raphael can revise these urgency settings after UX review.
