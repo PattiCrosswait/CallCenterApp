@@ -1,0 +1,11 @@
+1st prompt
+Build me a call center dashboard that helps managers see how their teams are performing and which agents need coaching. Use sample data for 20 agents across 3 teams over 8 weeks. 
+
+2nd prompt
+Include a Summary tab with key highlights, a Team Overview tab, and an Agent Workspace tab. 
+
+3rd prompt
+Track resolution, customer satisfaction, handling time, and quality. 
+
+4th prompt
+Highlight routine coaching in yellow and urgent coaching in red, and explain what each agent should focus on. Let managers filter by team and date. Keep it clean, easy to use, and simple to run locally with Python and Streamlit.
