@@ -1,0 +1,48 @@
+1. Call Volume and Demand
+•	Calls by day, hour, and channel
+•	Inbound versus outbound calls
+•	Top call reasons: balances, transfers, cards, loans, fraud, and online banking
+•	Abandoned calls and peak wait times
+•	Repeat callers and callback volume
+2. Service-Level Performance
+•	Average speed to answer
+•	Average wait time
+•	Service-level percentage, such as calls answered within 30 seconds
+•	Abandonment rate
+•	Average handle time
+•	First-call resolution rate
+•	Transfer and escalation rates
+3. Staff and Workforce Performance
+•	Calls handled by employee
+•	Availability, occupancy, and adherence to schedule
+•	After-call work time
+•	Performance trends by team or shift
+•	Overtime and staffing gaps
+•	Coaching and training needs
+4. Member Experience
+•	Member satisfaction scores
+•	Complaint volume and categories
+•	Sentiment or survey trends
+•	Resolution time
+•	Calls requiring manager intervention
+•	Member retention or follow-up outcomes
+5. Financial and Sales Opportunities
+•	Loan, credit card, deposit, and insurance referrals
+•	Products discussed versus products opened
+•	Referral conversion rates
+•	Fee reversals or waivers
+•	Revenue or balances influenced by the call center
+6. Risk, Fraud, and Compliance
+•	Fraud-related calls and attempted fraud
+•	Account lockouts and suspicious activity reports
+•	Authentication failures
+•	Privacy or compliance exceptions
+•	Calls involving complaints, disputes, or regulatory concerns
+•	Quality-assurance review results
+7. Operational Trends
+•	System outages affecting calls
+•	Reasons for repeat contacts
+•	Self-service opportunities
+•	Calls by member segment or branch
+•	Contact-center workload forecast
+•	Comparison against targets and prior periods

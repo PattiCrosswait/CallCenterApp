@@ -2,6 +2,35 @@
 
 For SEIS 606 Project 2, Raphael and Patti independently build a manager dashboard using the same fictional call center data and acceptance tests.
 
+## Run the sample dashboard locally
+
+The dashboard uses Python and Streamlit (Python 3.10 or later). From the repository root, create a virtual environment, install the app dependency, and start the app:
+
+```sh
+python -m venv .venv
+```
+
+Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+macOS or Linux:
+
+```sh
+source .venv/bin/activate
+```
+
+Then run:
+
+```sh
+python -m pip install -r requirements.txt
+python -m streamlit run dashboard/app.py
+```
+
+Streamlit opens the local dashboard in your browser. The demo has fictional data for 20 agents across three teams and eight weeks. Filter by team, employee, date range, or call reason; review coaching priorities; and explore one sample report from each of the seven categories.
+
 ## Shared project materials
 
 - [Dashboard feature spec](specs/001-call-center-dashboard/spec.md)
