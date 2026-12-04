@@ -1,0 +1,14 @@
+{
+  "dataset_version": "1.0.0",
+  "seed": 6062026,
+  "start": "2026-10-05",
+  "end": "2026-11-29",
+  "agents": 20,
+  "teams": 3,
+  "days": 56,
+  "performance_rows": 1120,
+  "sha256": {
+    "agents.csv": "1f6f44c0da64912f2d38e7c21e1c1fe4775defcbccd5d77b52d8774d70c5fed4",
+    "performance.csv": "f03f3560a87c8671aee3c27c961c2ce5b21f4665a26f1e74ec3228b838a12a69"
+  }
+}

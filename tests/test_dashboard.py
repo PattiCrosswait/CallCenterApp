@@ -12,12 +12,22 @@ class DashboardFixtureTests(unittest.TestCase):
         self.assertEqual(len(AGENTS), 20)
         self.assertEqual(len(TEAMS), 3)
         self.assertEqual(len(WEEKS), 8)
-        self.assertEqual(len(CALL_REASONS), 6)
-        self.assertEqual(len(RECORDS), 6572)
-        self.assertEqual(totals["calls"], 13792)
-        self.assertEqual(totals["resolved"], 11391)
-        self.assertEqual(totals["responses"], 2004)
-        self.assertEqual(totals["reviews"], 960)
+        self.assertEqual(CALL_REASONS, ["Not recorded"])
+        self.assertEqual(len(RECORDS), 1120)
+        self.assertEqual(totals["calls"], 28846)
+        self.assertEqual(totals["resolved"], 24602)
+        self.assertEqual(totals["responses"], 3809)
+        self.assertEqual(totals["reviews"], 305)
+
+    def test_records_use_daily_source_values(self):
+        first_record = RECORDS[0]
+
+        self.assertEqual(first_record["date"].isoformat(), "2026-10-05")
+        self.assertEqual(first_record["agentId"], "A001")
+        self.assertEqual(first_record["agent"], "Alex Rivera")
+        self.assertEqual(first_record["calls"], 25)
+        self.assertEqual(first_record["resolved"], 18)
+        self.assertEqual(first_record["handlingSeconds"], 14394)
 
     def test_report_library_keeps_one_report_per_category(self):
         categories = [report["category"] for report in REPORTS]
@@ -33,7 +43,7 @@ class DashboardFixtureTests(unittest.TestCase):
         self.assertFalse(metric_is_sufficient("quality", stats))
 
     def test_coaching_priority_marks_severe_performance_urgent(self):
-        agent = next(agent for agent in AGENTS if agent["name"] == "Reese Okafor")
+        agent = next(agent for agent in AGENTS if agent["name"] == "Alex Rivera")
         rows = [row for row in RECORDS if row["agent"] == agent["name"]]
         stats = {**agent, **aggregate(rows)}
         reasons = coachable_reasons(stats)
