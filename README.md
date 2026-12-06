@@ -1,50 +1,60 @@
-# Call Center App
+# Call Center App — React + Vite
 
-Raphael’s independent bake-off build. A Streamlit dashboard for reviewing call center performance and choosing coaching priorities. The sample contains 20 fictional agents across North, Central and South teams for October 5–November 29, 2026.
+Raphael’s independent bake-off dashboard, converted from Streamlit for static hosting on Vercel. The original CSV dataset is unchanged: 20 fictional agents, three teams, October 5–November 29, 2026.
 
-## Run the dashboard
+## Run locally
 
-Use Python 3.13 and uv. From this folder:
-
-```sh
-uv venv .venv --python 3.13
-uv pip install --python .venv/bin/python -r requirements-dev.txt
-./run.sh
-```
-
-Open http://127.0.0.1:8501. The environment on Raphael’s machine is already installed. On Windows use `.venv\Scripts\python` in place of `.venv/bin/python`, then run `.venv\Scripts\python -m streamlit run app.py`.
-
-## Use the app
-
-1. Choose teams and a date range in the sidebar. On a narrow window, expand the sidebar using the top-left button.
-2. Open Summary for metric highlights and agents ranked by coaching urgency. Red means immediate coaching and yellow means routine coaching. Expand Urgency thresholds to see the fictional settings.
-3. Review the five summary metrics and choose a weekly trend in Team overview.
-4. Sort the agent comparison table by clicking a column heading.
-5. Open Agent workspace and select an agent. Review their metrics, trend, evidence counts and coaching priorities.
-6. Use Reset filters to restore all teams and dates.
-
-All calculations and advice follow the active filters. Survey and quality sample sizes appear in agent details and chart tables. Charts have a table of weekly values. Blank denominators show N/A. The sample targets are quality ≥90, resolution ≥80%, satisfaction ≥85%, and handling time ≤8 minutes. Efficiency advice requires adequate quality and resolution. Agents with incomplete evidence receive an insufficient-data message for the affected measures.
-
-## Shared sample data
-
-Use Download shared dataset in the sidebar to obtain the exact CSVs, manifest and data guide for both builds. The manifest contains SHA-256 checksums. The shared ZIP includes only the dataset and its description. Recreate the data using `python scripts/generate_data.py` with the committed seed.
-
-## Verification
+Use Node.js 22.12+ (Node 24 LTS recommended).
 
 ```sh
-.venv/bin/python -m pytest -q
+npm ci
+npm run dev
 ```
 
-The tests cover contract AT01–AT10 including weighted aggregation, thresholds, invalid rows, reproducibility, team changes, empty selections and weekend data. Streamlit AppTest exercises the real app entrypoint. Automated checks support partner cross-testing and the separate human usability/scoring session.
+Open the local URL printed by Vite. No Python server, database, account, or API key is needed.
 
-## Project structure
+```sh
+npm test
+npm run build
+npm run preview
+```
 
-- `app.py` contains layout, charts and interaction.
-- `call_center/data.py` validates and filters CSV records.
-- `call_center/metrics.py` computes weighted aggregates and weekly results.
-- `call_center/coaching.py` contains the deterministic coaching rules.
-- `data/` contains the fixed sample files and manifest.
-- `tests/` contains calculation, coaching, validation and UI checks.
-- `specs/001-call-center-dashboard/` contains the feature spec, implementation plan and completed tasks.
+## Deploy to Vercel
 
-This build is developed locally on `raphael/dashboard`. The bake-off agreement calls for independent implementation until comparison. Branches in the same GitHub repository are visible to collaborators, so private implementation requires a local checkout or a separate private repository. Hosting and sharing this build can be configured when the intended audience is decided. Layout iteration can take place in `app.py` while retaining the tested calculations and coaching rules.
+1. Sign in to Vercel and import `PattiCrosswait/CallCenterApp`. Your GitHub connection must have repository access.
+2. Deploy branch **Raphaels-CallCenterApp-Vercel**, not the repository’s default branch. When importing, select the branch through the import URL or deploy that branch from the project’s deployment controls.
+3. Set the project root to the repository root, framework **Vite**, build command `npm run build`, output directory `dist`, and Node.js **24.x**.
+4. Under Settings → Environments → Production, set Branch Tracking to `Raphaels-CallCenterApp-Vercel` so future updates publish this version. Verify the deployment’s branch and commit before sharing its URL.
+5. Deploy and share the resulting `vercel.app` URL. If testers are asked to sign in to Vercel, review the project’s deployment protection settings and share the intended production URL.
+
+The included `vercel.json` specifies Vite and its output. This branch is prepared for deployment; pushing to GitHub alone does not create a Vercel project.
+
+## Features
+
+- Summary: urgent/routine/incomplete counts, metric highlights, ranked agent queue, top five or all, and links to agent details.
+- Team overview: selectable weekly metric, target line, weekly table, coaching counts, sortable agent comparison.
+- Agent workspace: metrics, sample counts, weekly trends, up to three coaching priorities, insufficient-evidence messages.
+- Team and inclusive date filters, reset, accessible tab keyboard navigation, responsive layout, and original dataset ZIP download.
+
+## Metric and coaching definitions
+
+All rates use summed numerators and denominators, not averages of percentages. Resolution = first-contact resolved / calls × 100; satisfaction = positive / responses × 100; handling = total seconds / calls / 60; quality = total review points / reviews. Missing observations invalidate the corresponding aggregate; zero denominators display N/A. Weeks start Monday, using only filtered days in partial weeks.
+
+| Metric | Coaching threshold | Immediate (red) | Minimum evidence |
+| --- | --- | --- | --- |
+| Quality | <90 | <85 | 3 reviews |
+| Resolution | <80% | <75% | 20 calls |
+| Satisfaction | <85% | <80% | 5 responses |
+| Handling time | >8 minutes | >10 minutes | 20 calls |
+
+Other triggered priorities are yellow. Handling-time advice also requires quality ≥90 and resolution ≥80%, each with sufficient evidence. Rules compare unrounded values; order is quality, resolution, satisfaction, efficiency, limited to three. Queue sorting: urgent priority count, total priority count, then agent name. An agent with some missing evidence can still receive advice on other metrics with enough evidence. Incomplete counts can overlap coaching counts.
+
+All data, targets, and urgency thresholds are fictional demo values. The app has no live data connection, authentication, or saved coaching notes.
+
+## Verification and source layout
+
+`src/model.js` contains validation, weighted calculations, weekly grouping, coaching rules, and summaries. `src/main.jsx` contains the React interface; `src/style.css` handles presentation. `data/` retains the original data and hash manifest. `public/call-center-shared-data-v1.zip` contains those same CSV files, manifest, and dataset README.
+
+`npm test` checks data hashes, weighted arithmetic, missing data, strict urgency boundaries, evidence safeguards, filtering, weekly grouping, validation, queue counts, and parity with the original Python implementation across six scenarios. `web-tests/python-parity.json` is generated from the original Python implementation, not from the JavaScript port.
+
+The original Python app and tests remain as reference; they are not needed for Vercel. See `STREAMLIT_REFERENCE.md` for the previous setup.

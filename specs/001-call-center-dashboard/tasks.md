@@ -11,3 +11,14 @@
 - [x] Inspect overview and agent workspace in the browser.
 - [ ] Iterate on UX from Raphael’s feedback.
 - [ ] Have both partners use the shared dataset, cross-test and record bake-off scores.
+
+
+## React / Vite conversion
+- [x] Preserve CSV bytes and downloadable dataset bundle.
+- [x] Port validation, aggregation, weekly grouping, coaching, and queue rules.
+- [x] Rebuild Summary, Team overview, and Agent workspace with filters and responsive styling.
+- [x] Add Node tests with original-Python comparison fixtures (11 tests pass).
+- [x] Build production static assets successfully.
+- [x] Browser-check all tabs, team filters/reset, weekend dates, coaching colors, show-all queue, agent navigation, metric selector, weekly table, column sorting, and ZIP download.
+- [x] Check narrow layout at 390px with no page overflow.
+- [x] Add Vercel configuration and deployment instructions.

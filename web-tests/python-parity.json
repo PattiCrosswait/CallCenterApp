@@ -1,0 +1,1474 @@
+[
+  {
+    "teams": [
+      "Central",
+      "North",
+      "South"
+    ],
+    "start": "2026-10-05",
+    "end": "2026-11-29",
+    "metrics": {
+      "calls": 28846,
+      "resolution": 85.28738819940374,
+      "satisfaction": 86.24310842740877,
+      "handling": 7.896261180059627,
+      "quality": 93.12786885245902,
+      "responses": 3809,
+      "reviews": 305
+    },
+    "agents": [
+      {
+        "metrics": {
+          "calls": 1450,
+          "resolution": 74.55172413793103,
+          "satisfaction": 74.87437185929649,
+          "handling": 8.679241379310344,
+          "quality": 85.5,
+          "responses": 199,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Accuracy & communication",
+              "evidence": "Quality 85.5/100 \u00b7 Sample target \u226590 \u00b7 16 reviews",
+              "action": "Review a recent quality assessment together. Practice accurate answers and a clear call summary.",
+              "urgent": false,
+              "key": "quality",
+              "urgency": "Coaching recommended"
+            },
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 74.6% \u00b7 Sample target \u226580% \u00b7 1450 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": true,
+              "key": "resolution",
+              "urgency": "Immediate coaching"
+            },
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 74.9% \u00b7 Sample target \u226585% \u00b7 199 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "3 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1538,
+          "resolution": 76.85305591677503,
+          "satisfaction": 91.2442396313364,
+          "handling": 7.5781967923710445,
+          "quality": 93.75,
+          "responses": 217,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 76.9% \u00b7 Sample target \u226580% \u00b7 1538 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": false,
+              "key": "resolution",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1623,
+          "resolution": 92.29821318545903,
+          "satisfaction": 73.91304347826087,
+          "handling": 7.011706715958102,
+          "quality": 95.0,
+          "responses": 184,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 73.9% \u00b7 Sample target \u226585% \u00b7 184 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1540,
+          "resolution": 92.66233766233766,
+          "satisfaction": 95.93908629441624,
+          "handling": 9.311060606060606,
+          "quality": 96.0,
+          "responses": 197,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Workflow efficiency",
+              "evidence": "Handling time 9.3 min \u00b7 Sample target \u22648 min \u00b7 1540 calls",
+              "action": "Review hold time and after-call work for avoidable steps while maintaining quality and resolution.",
+              "urgent": false,
+              "key": "handling",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1527,
+          "resolution": 94.89194499017681,
+          "satisfaction": 97.66355140186916,
+          "handling": 6.663621480026196,
+          "quality": 97.5,
+          "responses": 214,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [],
+          "status": "Maintain current performance"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1529,
+          "resolution": 73.77370830608241,
+          "satisfaction": 79.8076923076923,
+          "handling": 8.835796817091781,
+          "quality": 84.125,
+          "responses": 208,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Accuracy & communication",
+              "evidence": "Quality 84.1/100 \u00b7 Sample target \u226590 \u00b7 16 reviews",
+              "action": "Review a recent quality assessment together. Practice accurate answers and a clear call summary.",
+              "urgent": true,
+              "key": "quality",
+              "urgency": "Immediate coaching"
+            },
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 73.8% \u00b7 Sample target \u226580% \u00b7 1529 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": true,
+              "key": "resolution",
+              "urgency": "Immediate coaching"
+            },
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 79.8% \u00b7 Sample target \u226585% \u00b7 208 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "3 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1533,
+          "resolution": 77.75603392041748,
+          "satisfaction": 89.83957219251337,
+          "handling": 7.574809741248097,
+          "quality": 94.8125,
+          "responses": 187,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 77.8% \u00b7 Sample target \u226580% \u00b7 1533 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": false,
+              "key": "resolution",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1492,
+          "resolution": 90.88471849865952,
+          "satisfaction": 75.77319587628865,
+          "handling": 6.986930294906166,
+          "quality": 95.0,
+          "responses": 194,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 75.8% \u00b7 Sample target \u226585% \u00b7 194 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1507,
+          "resolution": 93.29794293297942,
+          "satisfaction": 95.26315789473684,
+          "handling": 9.26396814863968,
+          "quality": 96.5,
+          "responses": 190,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Workflow efficiency",
+              "evidence": "Handling time 9.3 min \u00b7 Sample target \u22648 min \u00b7 1507 calls",
+              "action": "Review hold time and after-call work for avoidable steps while maintaining quality and resolution.",
+              "urgent": false,
+              "key": "handling",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1514,
+          "resolution": 96.56538969616909,
+          "satisfaction": 96.19047619047619,
+          "handling": 6.532210479964773,
+          "quality": 97.1875,
+          "responses": 210,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [],
+          "status": "Maintain current performance"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1627,
+          "resolution": 72.7719729563614,
+          "satisfaction": 75.98039215686275,
+          "handling": 8.776879737758657,
+          "quality": 85.1875,
+          "responses": 204,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Accuracy & communication",
+              "evidence": "Quality 85.2/100 \u00b7 Sample target \u226590 \u00b7 16 reviews",
+              "action": "Review a recent quality assessment together. Practice accurate answers and a clear call summary.",
+              "urgent": false,
+              "key": "quality",
+              "urgency": "Coaching recommended"
+            },
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 72.8% \u00b7 Sample target \u226580% \u00b7 1627 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": true,
+              "key": "resolution",
+              "urgency": "Immediate coaching"
+            },
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 76.0% \u00b7 Sample target \u226585% \u00b7 204 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "3 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1561,
+          "resolution": 72.90198590647022,
+          "satisfaction": 93.17073170731707,
+          "handling": 7.571663463591714,
+          "quality": 92.5625,
+          "responses": 205,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 72.9% \u00b7 Sample target \u226580% \u00b7 1561 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": true,
+              "key": "resolution",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1605,
+          "resolution": 90.40498442367601,
+          "satisfaction": 72.11538461538461,
+          "handling": 6.959117341640706,
+          "quality": 95.25,
+          "responses": 208,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 72.1% \u00b7 Sample target \u226585% \u00b7 208 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1414,
+          "resolution": 92.36209335219236,
+          "satisfaction": 94.02985074626865,
+          "handling": 9.347736916548797,
+          "quality": 95.0,
+          "responses": 201,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Workflow efficiency",
+              "evidence": "Handling time 9.3 min \u00b7 Sample target \u22648 min \u00b7 1414 calls",
+              "action": "Review hold time and after-call work for avoidable steps while maintaining quality and resolution.",
+              "urgent": false,
+              "key": "handling",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1452,
+          "resolution": 95.52341597796143,
+          "satisfaction": 95.45454545454545,
+          "handling": 6.669214876033059,
+          "quality": 96.5625,
+          "responses": 198,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [],
+          "status": "Maintain current performance"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1406,
+          "resolution": 73.89758179231863,
+          "satisfaction": 76.69902912621359,
+          "handling": 8.656887150308203,
+          "quality": 85.25,
+          "responses": 206,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Accuracy & communication",
+              "evidence": "Quality 85.2/100 \u00b7 Sample target \u226590 \u00b7 16 reviews",
+              "action": "Review a recent quality assessment together. Practice accurate answers and a clear call summary.",
+              "urgent": false,
+              "key": "quality",
+              "urgency": "Coaching recommended"
+            },
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 73.9% \u00b7 Sample target \u226580% \u00b7 1406 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": true,
+              "key": "resolution",
+              "urgency": "Immediate coaching"
+            },
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 76.7% \u00b7 Sample target \u226585% \u00b7 206 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "3 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1557,
+          "resolution": 76.55748233782916,
+          "satisfaction": 91.09947643979058,
+          "handling": 7.531181759794476,
+          "quality": 93.875,
+          "responses": 191,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 76.6% \u00b7 Sample target \u226580% \u00b7 1557 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": false,
+              "key": "resolution",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1525,
+          "resolution": 90.81967213114754,
+          "satisfaction": 73.84615384615384,
+          "handling": 7.0561202185792355,
+          "quality": 94.5625,
+          "responses": 195,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 73.8% \u00b7 Sample target \u226585% \u00b7 195 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1438,
+          "resolution": 92.55910987482615,
+          "satisfaction": 94.47236180904522,
+          "handling": 9.295120537783959,
+          "quality": 95.5,
+          "responses": 199,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Workflow efficiency",
+              "evidence": "Handling time 9.3 min \u00b7 Sample target \u22648 min \u00b7 1438 calls",
+              "action": "Review hold time and after-call work for avoidable steps while maintaining quality and resolution.",
+              "urgent": false,
+              "key": "handling",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 8,
+          "resolution": 100.0,
+          "satisfaction": 100.0,
+          "handling": 6.135416666666667,
+          "quality": 98.0,
+          "responses": 2,
+          "reviews": 1
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      }
+    ],
+    "weeks": [
+      {
+        "week": "2026-10-05",
+        "calls": 3630,
+        "resolution": 84.40771349862258,
+        "satisfaction": 85.90308370044053,
+        "handling": 7.93469696969697,
+        "quality": 91.6842105263158,
+        "responses": 454,
+        "reviews": 38
+      },
+      {
+        "week": "2026-10-12",
+        "calls": 3748,
+        "resolution": 84.71184631803628,
+        "satisfaction": 85.45081967213115,
+        "handling": 7.995477588046958,
+        "quality": 92.52631578947368,
+        "responses": 488,
+        "reviews": 38
+      },
+      {
+        "week": "2026-10-19",
+        "calls": 3664,
+        "resolution": 85.18013100436681,
+        "satisfaction": 88.58921161825727,
+        "handling": 8.054580604075692,
+        "quality": 92.47368421052632,
+        "responses": 482,
+        "reviews": 38
+      },
+      {
+        "week": "2026-10-26",
+        "calls": 3533,
+        "resolution": 85.1967166713841,
+        "satisfaction": 84.38735177865613,
+        "handling": 7.972954995754317,
+        "quality": 92.76315789473684,
+        "responses": 506,
+        "reviews": 38
+      },
+      {
+        "week": "2026-11-02",
+        "calls": 3565,
+        "resolution": 85.24544179523141,
+        "satisfaction": 85.41226215644821,
+        "handling": 7.839593267882187,
+        "quality": 93.65789473684211,
+        "responses": 473,
+        "reviews": 38
+      },
+      {
+        "week": "2026-11-09",
+        "calls": 3634,
+        "resolution": 84.72757292239956,
+        "satisfaction": 87.52642706131078,
+        "handling": 7.854613832324344,
+        "quality": 93.94736842105263,
+        "responses": 473,
+        "reviews": 38
+      },
+      {
+        "week": "2026-11-16",
+        "calls": 3550,
+        "resolution": 85.09859154929578,
+        "satisfaction": 87.41573033707866,
+        "handling": 7.771192488262911,
+        "quality": 93.94871794871794,
+        "responses": 445,
+        "reviews": 39
+      },
+      {
+        "week": "2026-11-23",
+        "calls": 3522,
+        "resolution": 87.81942078364565,
+        "satisfaction": 85.45081967213115,
+        "handling": 7.73582244936589,
+        "quality": 94.0,
+        "responses": 488,
+        "reviews": 38
+      }
+    ]
+  },
+  {
+    "teams": [
+      "South"
+    ],
+    "start": "2026-10-05",
+    "end": "2026-11-29",
+    "metrics": {
+      "calls": 7386,
+      "resolution": 85.86515028432169,
+      "satisfaction": 86.27648839556004,
+      "handling": 7.819846105244156,
+      "quality": 93.20987654320987,
+      "responses": 991,
+      "reviews": 81
+    },
+    "agents": [
+      {
+        "metrics": {
+          "calls": 1452,
+          "resolution": 95.52341597796143,
+          "satisfaction": 95.45454545454545,
+          "handling": 6.669214876033059,
+          "quality": 96.5625,
+          "responses": 198,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [],
+          "status": "Maintain current performance"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1406,
+          "resolution": 73.89758179231863,
+          "satisfaction": 76.69902912621359,
+          "handling": 8.656887150308203,
+          "quality": 85.25,
+          "responses": 206,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Accuracy & communication",
+              "evidence": "Quality 85.2/100 \u00b7 Sample target \u226590 \u00b7 16 reviews",
+              "action": "Review a recent quality assessment together. Practice accurate answers and a clear call summary.",
+              "urgent": false,
+              "key": "quality",
+              "urgency": "Coaching recommended"
+            },
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 73.9% \u00b7 Sample target \u226580% \u00b7 1406 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": true,
+              "key": "resolution",
+              "urgency": "Immediate coaching"
+            },
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 76.7% \u00b7 Sample target \u226585% \u00b7 206 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "3 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1557,
+          "resolution": 76.55748233782916,
+          "satisfaction": 91.09947643979058,
+          "handling": 7.531181759794476,
+          "quality": 93.875,
+          "responses": 191,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 76.6% \u00b7 Sample target \u226580% \u00b7 1557 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": false,
+              "key": "resolution",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1525,
+          "resolution": 90.81967213114754,
+          "satisfaction": 73.84615384615384,
+          "handling": 7.0561202185792355,
+          "quality": 94.5625,
+          "responses": 195,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 73.8% \u00b7 Sample target \u226585% \u00b7 195 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 1438,
+          "resolution": 92.55910987482615,
+          "satisfaction": 94.47236180904522,
+          "handling": 9.295120537783959,
+          "quality": 95.5,
+          "responses": 199,
+          "reviews": 16
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Workflow efficiency",
+              "evidence": "Handling time 9.3 min \u00b7 Sample target \u22648 min \u00b7 1438 calls",
+              "action": "Review hold time and after-call work for avoidable steps while maintaining quality and resolution.",
+              "urgent": false,
+              "key": "handling",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 8,
+          "resolution": 100.0,
+          "satisfaction": 100.0,
+          "handling": 6.135416666666667,
+          "quality": 98.0,
+          "responses": 2,
+          "reviews": 1
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      }
+    ],
+    "weeks": [
+      {
+        "week": "2026-10-05",
+        "calls": 865,
+        "resolution": 84.04624277456648,
+        "satisfaction": 88.14814814814815,
+        "handling": 7.710481695568401,
+        "quality": 91.7,
+        "responses": 135,
+        "reviews": 10
+      },
+      {
+        "week": "2026-10-12",
+        "calls": 971,
+        "resolution": 85.58187435633367,
+        "satisfaction": 84.55882352941177,
+        "handling": 7.8677480260899415,
+        "quality": 92.8,
+        "responses": 136,
+        "reviews": 10
+      },
+      {
+        "week": "2026-10-19",
+        "calls": 891,
+        "resolution": 86.08305274971941,
+        "satisfaction": 86.25954198473282,
+        "handling": 8.12517770295548,
+        "quality": 93.2,
+        "responses": 131,
+        "reviews": 10
+      },
+      {
+        "week": "2026-10-26",
+        "calls": 940,
+        "resolution": 85.31914893617021,
+        "satisfaction": 86.36363636363636,
+        "handling": 7.907960992907801,
+        "quality": 92.6,
+        "responses": 132,
+        "reviews": 10
+      },
+      {
+        "week": "2026-11-02",
+        "calls": 933,
+        "resolution": 86.17363344051446,
+        "satisfaction": 81.10236220472441,
+        "handling": 7.724919614147909,
+        "quality": 94.8,
+        "responses": 127,
+        "reviews": 10
+      },
+      {
+        "week": "2026-11-09",
+        "calls": 929,
+        "resolution": 85.79117330462863,
+        "satisfaction": 87.06896551724138,
+        "handling": 7.814424111948331,
+        "quality": 93.1,
+        "responses": 116,
+        "reviews": 10
+      },
+      {
+        "week": "2026-11-16",
+        "calls": 1004,
+        "resolution": 85.75697211155378,
+        "satisfaction": 88.67924528301887,
+        "handling": 7.6917994687915,
+        "quality": 93.54545454545455,
+        "responses": 106,
+        "reviews": 11
+      },
+      {
+        "week": "2026-11-23",
+        "calls": 853,
+        "resolution": 88.27667057444314,
+        "satisfaction": 88.88888888888889,
+        "handling": 7.72063305978898,
+        "quality": 93.9,
+        "responses": 108,
+        "reviews": 10
+      }
+    ]
+  },
+  {
+    "teams": [
+      "North"
+    ],
+    "start": "2026-10-07",
+    "end": "2026-10-13",
+    "metrics": {
+      "calls": 1429,
+      "resolution": 83.97480755773267,
+      "satisfaction": 83.92857142857143,
+      "handling": 7.977466759972008,
+      "quality": 91.78571428571429,
+      "responses": 168,
+      "reviews": 14
+    },
+    "agents": [
+      {
+        "metrics": {
+          "calls": 194,
+          "resolution": 78.35051546391753,
+          "satisfaction": 77.27272727272727,
+          "handling": 8.584020618556702,
+          "quality": 83.0,
+          "responses": 22,
+          "reviews": 2
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 78.4% \u00b7 Sample target \u226580% \u00b7 194 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": false,
+              "key": "resolution",
+              "urgency": "Coaching recommended"
+            },
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 77.3% \u00b7 Sample target \u226585% \u00b7 22 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [
+            "Quality"
+          ],
+          "status": "2 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 183,
+          "resolution": 79.78142076502732,
+          "satisfaction": 92.0,
+          "handling": 7.690983606557377,
+          "quality": 93.0,
+          "responses": 25,
+          "reviews": 2
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 79.8% \u00b7 Sample target \u226580% \u00b7 183 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": false,
+              "key": "resolution",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [
+            "Quality"
+          ],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 239,
+          "resolution": 93.72384937238493,
+          "satisfaction": 65.51724137931035,
+          "handling": 7.247768479776848,
+          "quality": 94.5,
+          "responses": 29,
+          "reviews": 2
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 65.5% \u00b7 Sample target \u226585% \u00b7 29 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [
+            "Quality"
+          ],
+          "status": "1 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 194,
+          "resolution": 88.65979381443299,
+          "satisfaction": 96.55172413793103,
+          "handling": 9.403865979381443,
+          "quality": 96.5,
+          "responses": 29,
+          "reviews": 2
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 216,
+          "resolution": 94.44444444444444,
+          "satisfaction": 100.0,
+          "handling": 6.573533950617283,
+          "quality": 98.0,
+          "responses": 23,
+          "reviews": 2
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 207,
+          "resolution": 76.32850241545894,
+          "satisfaction": 72.72727272727273,
+          "handling": 9.034782608695652,
+          "quality": 82.5,
+          "responses": 22,
+          "reviews": 2
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 76.3% \u00b7 Sample target \u226580% \u00b7 207 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": false,
+              "key": "resolution",
+              "urgency": "Coaching recommended"
+            },
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 72.7% \u00b7 Sample target \u226585% \u00b7 22 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": true,
+              "key": "satisfaction",
+              "urgency": "Immediate coaching"
+            }
+          ],
+          "insufficient": [
+            "Quality"
+          ],
+          "status": "2 coaching priorities"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 196,
+          "resolution": 73.46938775510205,
+          "satisfaction": 83.33333333333333,
+          "handling": 7.553061224489796,
+          "quality": 95.0,
+          "responses": 18,
+          "reviews": 2
+        },
+        "assessment": {
+          "priorities": [
+            {
+              "title": "Issue resolution",
+              "evidence": "Resolution 73.5% \u00b7 Sample target \u226580% \u00b7 196 calls",
+              "action": "Review repeat-contact scenarios. Practice diagnosis and confirm the issue is resolved before closing.",
+              "urgent": true,
+              "key": "resolution",
+              "urgency": "Immediate coaching"
+            },
+            {
+              "title": "Customer communication",
+              "evidence": "Satisfaction 83.3% \u00b7 Sample target \u226585% \u00b7 18 responses",
+              "action": "Review available customer feedback. Practice listening, explaining the next step, and checking understanding.",
+              "urgent": false,
+              "key": "satisfaction",
+              "urgency": "Coaching recommended"
+            }
+          ],
+          "insufficient": [
+            "Quality"
+          ],
+          "status": "2 coaching priorities"
+        }
+      }
+    ],
+    "weeks": [
+      {
+        "week": "2026-10-05",
+        "calls": 834,
+        "resolution": 84.1726618705036,
+        "satisfaction": 82.24299065420561,
+        "handling": 7.974520383693045,
+        "quality": 90.85714285714286,
+        "responses": 107,
+        "reviews": 7
+      },
+      {
+        "week": "2026-10-12",
+        "calls": 595,
+        "resolution": 83.69747899159664,
+        "satisfaction": 86.88524590163935,
+        "handling": 7.981596638655462,
+        "quality": 92.71428571428571,
+        "responses": 61,
+        "reviews": 7
+      }
+    ]
+  },
+  {
+    "teams": [
+      "Central"
+    ],
+    "start": "2026-10-10",
+    "end": "2026-10-11",
+    "metrics": {
+      "calls": 0,
+      "resolution": null,
+      "satisfaction": null,
+      "handling": null,
+      "quality": null,
+      "responses": 0,
+      "reviews": 0
+    },
+    "agents": [
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      }
+    ],
+    "weeks": [
+      {
+        "week": "2026-10-05",
+        "calls": 0,
+        "resolution": null,
+        "satisfaction": null,
+        "handling": null,
+        "quality": null,
+        "responses": 0,
+        "reviews": 0
+      }
+    ]
+  },
+  {
+    "teams": [],
+    "start": "2026-10-05",
+    "end": "2026-11-29",
+    "metrics": {
+      "calls": 0,
+      "resolution": null,
+      "satisfaction": null,
+      "handling": null,
+      "quality": null,
+      "responses": 0,
+      "reviews": 0
+    },
+    "agents": [],
+    "weeks": []
+  },
+  {
+    "teams": [
+      "South"
+    ],
+    "start": "2026-11-29",
+    "end": "2026-11-29",
+    "metrics": {
+      "calls": 0,
+      "resolution": null,
+      "satisfaction": null,
+      "handling": null,
+      "quality": null,
+      "responses": 0,
+      "reviews": 0
+    },
+    "agents": [
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      },
+      {
+        "metrics": {
+          "calls": 0,
+          "resolution": null,
+          "satisfaction": null,
+          "handling": null,
+          "quality": null,
+          "responses": 0,
+          "reviews": 0
+        },
+        "assessment": {
+          "priorities": [],
+          "insufficient": [
+            "Quality",
+            "Resolution",
+            "Satisfaction",
+            "Handling time"
+          ],
+          "status": "Not enough data for a complete coaching assessment"
+        }
+      }
+    ],
+    "weeks": [
+      {
+        "week": "2026-11-23",
+        "calls": 0,
+        "resolution": null,
+        "satisfaction": null,
+        "handling": null,
+        "quality": null,
+        "responses": 0,
+        "reviews": 0
+      }
+    ]
+  }
+]

@@ -37,3 +37,10 @@ Use the same generated CSVs for both builds. Login, live integrations, real empl
 Added at Raphael’s request on November 30, 2026. Summary sits alongside Team overview and Agent workspace and uses the same active team/date filters. It shows counts of agents needing immediate or routine coaching, incomplete evidence, metric focus counts, and an agent queue ordered by number of urgent issues, then total priorities, then name. A manager can expand the queue beyond its first five agents.
 
 Routine priorities are yellow. Immediate priorities are red with a text label. Initial fictional urgency thresholds are quality below 85/100, resolution below 75%, satisfaction below 80%, and handling time above 10 minutes. Exact urgency thresholds remain routine. Existing target triggers, sample-size requirements and handling-time safeguards still apply. Raphael can revise these urgency settings after UX review.
+
+
+## React / Vercel conversion — December 6, 2026
+
+The separate `Raphaels-CallCenterApp-Vercel` branch provides the same dashboard in React and Vite. CSV bytes, metric formulas, evidence requirements, priority ordering, urgency thresholds, weekly boundaries, and queue ranking remain unchanged. The dashboard runs in the browser with no backend. Dataset download must contain the unchanged source files. All three views, inclusive filters, reset, comparison sorting, metric help, weekly tables, and incomplete-data states remain available. Agent names and Summary cards additionally link directly to Agent workspace. Date-range validation and keyboard tab navigation are required. Static build output is `dist/`; Vercel uses the repository root.
+
+Acceptance: dataset SHA256 hashes match the original manifest; JavaScript metrics and coaching match Python across whole-period, team-only, partial-week, weekend-only, empty-team, and single-day scenarios; production build succeeds; browser review confirms filters, three tabs, coaching colors, and narrow layout.
